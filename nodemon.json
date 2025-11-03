@@ -1,0 +1,9 @@
+{
+  "watch": ["server.js", "translate-script.js"],
+  "ignore": ["translation-cache/*", "node_modules/*"],
+  "ext": "js,json",
+  "env": {
+    "NODE_ENV": "development"
+  }
+}
+
